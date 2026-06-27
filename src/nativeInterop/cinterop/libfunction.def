@@ -1,0 +1,6 @@
+headers = function.h
+package = io.github.ignaciodelatorrearias.function.internal.cinterop
+
+compilerOpts = -Ifunction/
+
+libraryPaths = function/
